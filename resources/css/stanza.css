@@ -1,0 +1,237 @@
+/* Poetry layout archetypes — shared by public poem pages. */
+
+.poetry-layout {
+    width: 100%;
+}
+
+/* Individual Sher */
+
+.poetry-layout--fard_sher .poem-couplet {
+    max-width: 780px;
+    margin: 0 auto 34px;
+    text-align: center;
+    font-size: clamp(1.5rem, 2.4vw, 2.2rem);
+    line-height: 2.2;
+}
+
+/* Ghazal */
+
+.poetry-layout--ghazal .poetry-stanza-verses {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.poetry-layout--ghazal .poem-couplet {
+    min-width: 0;
+    margin: 0;
+    padding: 18px 14px;
+    text-align: justify;
+    text-align-last: justify;
+    line-height: 2.5;
+}
+
+/* Rubai */
+
+.poetry-layout--rubai .poetry-stanza-block {
+    max-width: 760px;
+    margin-inline: auto;
+    padding-block: 22px;
+}
+
+.poetry-layout--rubai .poem-couplet {
+    margin-bottom: 12px;
+    text-align: center;
+    line-height: 2.2;
+}
+
+/* Qita */
+
+.poetry-layout--qita .poetry-stanza-block {
+    max-width: 760px;
+    margin-inline: auto;
+    padding-block: 22px;
+}
+
+.poetry-layout--qita .poem-couplet {
+    margin-bottom: 12px;
+    text-align: center;
+    line-height: 2.2;
+}
+
+/* Musaddas — six-line stanza */
+
+.poetry-layout--musaddas .poetry-stanza-block {
+    max-width: 900px;
+    margin-inline: auto;
+    padding: 26px clamp(16px, 3vw, 32px);
+}
+
+/* Mukhammas — five-line stanza */
+
+.poetry-layout--mukhammas .poetry-stanza-block {
+    max-width: 900px;
+    margin-inline: auto;
+    padding: 26px clamp(16px, 3vw, 32px);
+}
+
+/* Shared stanza headings */
+
+.poetry-stanza-heading {
+    margin: 0 0 16px;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* Verse spacing */
+
+.poetry-stanza-verses .poem-couplet {
+    margin-bottom: 12px;
+}
+
+/* Band separator */
+
+.poetry-band-separator {
+    margin: 22px 0;
+    color: var(--gold, #b18a48);
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: .2em;
+}
+
+/* Nazm */
+
+.poetry-layout--nazm .poetry-stanza-block {
+    max-width: 820px;
+    margin-inline: auto;
+    text-align: right;
+}
+
+.poetry-layout--nazm .poem-couplet {
+    margin-bottom: 14px;
+    line-height: 2.4;
+}
+
+/* Haiku */
+
+.poetry-layout--haiku .poetry-stanza-block {
+    max-width: 440px;
+    margin-inline: auto;
+    padding-block: 12px;
+}
+
+.poetry-layout--haiku .poem-couplet {
+    margin-bottom: 6px;
+    text-align: center;
+    line-height: 1.9;
+}
+
+/* Mahiya */
+
+.poetry-layout--mahiya .poetry-stanza-block {
+    max-width: 440px;
+    margin-inline: auto;
+    padding-block: 12px;
+}
+
+.poetry-layout--mahiya .poem-couplet {
+    margin-bottom: 6px;
+    text-align: center;
+    line-height: 1.9;
+}
+
+/* Tappay */
+
+.poetry-layout--tappay .poetry-stanza-block {
+    max-width: 440px;
+    margin-inline: auto;
+    padding-block: 12px;
+}
+
+.poetry-layout--tappay .poem-couplet {
+    margin-bottom: 6px;
+    text-align: center;
+    line-height: 1.9;
+}
+
+/* Common stanza spacing */
+
+.poetry-stanza-block {
+    margin-bottom: 28px;
+}
+
+/* Responsive layouts */
+
+@media (max-width: 760px) {
+    .poetry-layout--ghazal .poetry-stanza-verses {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .poetry-layout--musaddas .poetry-stanza-block,
+    .poetry-layout--mukhammas .poetry-stanza-block {
+        padding: 18px 12px;
+    }
+
+    .poetry-layout--rubai .poetry-stanza-block,
+    .poetry-layout--qita .poetry-stanza-block {
+        padding-block: 16px;
+    }
+
+    .poetry-stanza-block {
+        margin-bottom: 22px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .poetry-layout *,
+    .poetry-layout *::before,
+    .poetry-layout *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Print support */
+
+@media print {
+    .poetry-layout {
+        color: #000 !important;
+    }
+
+    .poetry-stanza-block,
+    .poem-couplet {
+        break-inside: avoid;
+    }
+
+    .poetry-band-separator {
+        color: #555 !important;
+    }
+}
+/* Stanza card presentation retained from main branch */
+.poetry-stanza-block {
+    padding: 24px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+/* Granular Misra alignment overrides */
+.misra-right-align {
+    text-align: right;
+    direction: rtl;
+}
+
+.misra-center-align {
+    text-align: center;
+    direction: rtl;
+}
+
+.misra-justified {
+    text-align: justify;
+    text-align-last: justify;
+}

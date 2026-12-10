@@ -1,0 +1,84 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Local SQLite databases
+/database/*.sqlite
+/database/*.sqlite-*
+
+# Laravel generated cache
+/bootstrap/cache/*.php
+
+# Laravel runtime files
+/storage/logs/*
+!/storage/logs/.gitignore
+
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitignore
+
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+
+# Local backups and database exports
+*.sql.gz
+*.dump
+*.bak
+*.backup
+
+# PoetryPortal: separate importer and data workspace
+
+# Additional environment files and database exports
+.env.*
+!.env.example
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.backup
+
+# Existing import utilities and generated data
+/output/
+/poetry_importer/
+/*.py
+/ImportPoetry21.php
+/bang_e_dara_import.php
+/excel_mysql_importer2.oy
+/*.xlsx
+/*.html
+/python path.txt
+/$backup
+
+# Files intentionally kept outside the portal repository
+/migrate-step.bat
+/database/migrations/back up/
+/database/migrations/*.txt
+
+# Deferred destructive import command
+/app/Console/Commands/ImportPoetry21.php
