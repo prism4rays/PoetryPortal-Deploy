@@ -1,0 +1,9 @@
+
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/smarteks/public_html/poetry.smarteksolutions.com.pk
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -R public/. $DEPLOYPATH/
+    - /bin/sed -i "s#__DIR__.'/../#'/home/smarteks/repositories/PoetryPortal-Deploy/#g" $DEPLOYPATH/index.php
+    - /bin/ln -sfn /home/smarteks/repositories/PoetryPortal-Deploy/storage/app/public $DEPLOYPATH/storage
